@@ -1,11 +1,12 @@
 {
- "updated": "2026-10-31",
+ "updated": "2026-11-20",
  "sifir": {
   "source": "Markaların resmi fiyat listeleri (araclo.com derlemesi)",
   "sourceUrl": "https://www.araclo.com/sifir-arac-fiyatlari",
   "months": [
    "2026-09",
-   "2026-10"
+   "2026-10",
+   "2026-11"
   ],
   "segments": [
    {
@@ -18,7 +19,8 @@
       "trim": "1.0L 67 PS AMT",
       "list": {
        "2026-09": 1435000,
-       "2026-10": 1460000
+       "2026-10": 1460000,
+       "2026-11": 1460000
       },
       "deal": {},
       "src": [
@@ -30,10 +32,12 @@
       "name": "Hyundai Inster",
       "trim": "71,1 kW Dynamic (elektrikli)",
       "list": {
-       "2026-10": 1670000
+       "2026-10": 1670000,
+       "2026-11": 1670000
       },
       "deal": {
-       "2026-10": 1520000
+       "2026-10": 1520000,
+       "2026-11": 1520000
       },
       "src": [
        "Hyundai",
@@ -44,7 +48,8 @@
       "name": "Fiat 500e",
       "trim": "Giorgio Armani 42 kWh (elektrikli)",
       "list": {
-       "2026-10": 2379900
+       "2026-10": 2379900,
+       "2026-11": 2379900
       },
       "deal": {},
       "src": [
@@ -64,10 +69,12 @@
       "trim": "expression TCe 100",
       "list": {
        "2026-09": 1338000,
-       "2026-10": 1460000
+       "2026-10": 1460000,
+       "2026-11": 1460000
       },
       "deal": {
-       "2026-10": 1390000
+       "2026-10": 1390000,
+       "2026-11": 1390000
       },
       "note": "Ekim'de yeni model yılına geçti",
       "src": [
@@ -79,10 +86,12 @@
       "name": "Dacia Logan",
       "trim": "essential TCe 100",
       "list": {
-       "2026-10": 1470000
+       "2026-10": 1470000,
+       "2026-11": 1470000
       },
       "deal": {
-       "2026-10": 1328000
+       "2026-10": 1328000,
+       "2026-11": 1328000
       },
       "src": [
        "Dacia",
@@ -93,10 +102,12 @@
       "name": "Opel Corsa",
       "trim": "1.2 100 HP MT6 Edition",
       "list": {
-       "2026-10": 1535000
+       "2026-10": 1535000,
+       "2026-11": 1535000
       },
       "deal": {
-       "2026-10": 1335000
+       "2026-10": 1335000,
+       "2026-11": 1460000
       },
       "src": [
        "Opel",
@@ -108,11 +119,13 @@
       "trim": "1.0 T-GDI 90 PS Jump",
       "list": {
        "2026-09": 1562000,
-       "2026-10": 1582000
+       "2026-10": 1582000,
+       "2026-11": 1582000
       },
       "deal": {
        "2026-09": 1555000,
-       "2026-10": 1575000
+       "2026-10": 1575000,
+       "2026-11": 1575000
       },
       "src": [
        "Hyundai",
@@ -123,7 +136,8 @@
       "name": "Citroën ë-C3",
       "trim": "83 kW Plus (elektrikli)",
       "list": {
-       "2026-10": 1645000
+       "2026-10": 1645000,
+       "2026-11": 1645000
       },
       "deal": {},
       "src": [
@@ -135,10 +149,12 @@
       "name": "Fiat Grande Panda",
       "trim": "La Prima 44 kWh (elektrikli)",
       "list": {
-       "2026-10": 1684900
+       "2026-10": 1684900,
+       "2026-11": 1684900
       },
       "deal": {
-       "2026-10": 1584900
+       "2026-10": 1584900,
+       "2026-11": 1609900
       },
       "src": [
        "Fiat",
@@ -150,7 +166,8 @@
       "trim": "evolution plus TCe EDC 115",
       "list": {
        "2026-09": 1830000,
-       "2026-10": 1830000
+       "2026-10": 1830000,
+       "2026-11": 1830000
       },
       "deal": {},
       "src": [
@@ -162,22 +179,25 @@
       "name": "SEAT Ibiza",
       "trim": "1.0 TSI 116 PS DSG Style Plus",
       "list": {
-       "2026-10": 1985000
+       "2026-10": 1985000,
+       "2026-11": 1985100
       },
       "deal": {},
       "src": [
        "araclo (SEAT)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-b-segmenti-sifir-arac-fiyatlari"
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-b-segmenti-sifir-arac-fiyatlari"
       ]
      },
      {
       "name": "Škoda Fabia",
       "trim": "Premium 1.0 TSI 115 PS DSG",
       "list": {
-       "2026-10": 2009900
+       "2026-10": 2009900,
+       "2026-11": 2010000
       },
       "deal": {
-       "2026-10": 1877900
+       "2026-10": 1877900,
+       "2026-11": 1772700
       },
       "src": [
        "Škoda",
@@ -188,7 +208,8 @@
       "name": "Peugeot e-208",
       "trim": "GT 100 kW (elektrikli)",
       "list": {
-       "2026-10": 2080000
+       "2026-10": 2080000,
+       "2026-11": 2080000
       },
       "deal": {},
       "src": [
@@ -200,7 +221,8 @@
       "name": "Renault 5 E-Tech",
       "trim": "Techno EV52 150 hp (elektrikli)",
       "list": {
-       "2026-10": 2140000
+       "2026-10": 2140000,
+       "2026-11": 2140000
       },
       "deal": {},
       "src": [
@@ -212,10 +234,12 @@
       "name": "Toyota Yaris",
       "trim": "1.5 Hybrid Flame e-CVT",
       "list": {
-       "2026-10": 2521000
+       "2026-10": 2521000,
+       "2026-11": 2546500
       },
       "deal": {
-       "2026-10": 2080000
+       "2026-10": 2080000,
+       "2026-11": 2100000
       },
       "src": [
        "Toyota",
@@ -234,11 +258,13 @@
       "trim": "Easy 1.6 MultiJet 130 HP",
       "list": {
        "2026-09": 1499900,
-       "2026-10": 1499900
+       "2026-10": 1499900,
+       "2026-11": 1499900
       },
       "deal": {
        "2026-09": 1449900,
-       "2026-10": 1449900
+       "2026-10": 1449900,
+       "2026-11": 1449900
       },
       "src": [
        "Fiat",
@@ -250,7 +276,8 @@
       "trim": "Touch 1.3 TCe 140",
       "list": {
        "2026-09": 1841000,
-       "2026-10": 1841000
+       "2026-10": 1841000,
+       "2026-11": 1841000
       },
       "deal": {},
       "src": [
@@ -262,7 +289,8 @@
       "name": "Togg T10F",
       "trim": "V1 RWD Standart Menzil (elektrikli)",
       "list": {
-       "2026-10": 1884980
+       "2026-10": 1884980,
+       "2026-11": 1884980
       },
       "deal": {},
       "src": [
@@ -274,7 +302,8 @@
       "name": "Kia XCeed",
       "trim": "1.0L 115 PS DCT Cool",
       "list": {
-       "2026-10": 1960000
+       "2026-10": 1960000,
+       "2026-11": 2099000
       },
       "deal": {},
       "src": [
@@ -286,7 +315,8 @@
       "name": "Hyundai i30",
       "trim": "1.6 T-GDI 150 PS DCT Comfort",
       "list": {
-       "2026-10": 2120000
+       "2026-10": 2120000,
+       "2026-11": 2120000
       },
       "deal": {},
       "src": [
@@ -298,10 +328,12 @@
       "name": "Citroën C4",
       "trim": "1.2 Hybrid 145 eDCS6 You",
       "list": {
-       "2026-10": 2295000
+       "2026-10": 2295000,
+       "2026-11": 2295000
       },
       "deal": {
-       "2026-10": 2140000
+       "2026-10": 2140000,
+       "2026-11": 2140000
       },
       "src": [
        "Citroën",
@@ -312,7 +344,8 @@
       "name": "Opel Astra",
       "trim": "1.5 130 HP Dizel AT8 Edition",
       "list": {
-       "2026-10": 2330000
+       "2026-10": 2330000,
+       "2026-11": 2350000
       },
       "deal": {},
       "src": [
@@ -324,7 +357,8 @@
       "name": "Peugeot 308",
       "trim": "Allure 1.5 BlueHDi 130 hp EAT8",
       "list": {
-       "2026-10": 2360000
+       "2026-10": 2360000,
+       "2026-11": 2360000
       },
       "deal": {},
       "src": [
@@ -336,7 +370,8 @@
       "name": "Volkswagen Golf",
       "trim": "1.5 TSI 116 PS Manuel Impression",
       "list": {
-       "2026-10": 2390000
+       "2026-10": 2390000,
+       "2026-11": 2390100
       },
       "deal": {},
       "src": [
@@ -349,11 +384,13 @@
       "trim": "1.5 Vision Plus Multidrive S",
       "list": {
        "2026-09": 2545500,
-       "2026-10": 2545500
+       "2026-10": 2545500,
+       "2026-11": 2545500
       },
       "deal": {
        "2026-09": 1850000,
-       "2026-10": 1965000
+       "2026-10": 1965000,
+       "2026-11": 1965000
       },
       "src": [
        "Toyota",
@@ -364,19 +401,21 @@
       "name": "SEAT Leon",
       "trim": "1.5 eTSI 116 PS DSG Style",
       "list": {
-       "2026-10": 2560000
+       "2026-10": 2560000,
+       "2026-11": 2560100
       },
       "deal": {},
       "src": [
        "araclo (SEAT)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-c-segmenti-sifir-arac-fiyatlari"
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-c-segmenti-sifir-arac-fiyatlari"
       ]
      },
      {
       "name": "Peugeot 408",
       "trim": "Allure 1.2 Hybrid 145 hp eDCS6",
       "list": {
-       "2026-10": 2685000
+       "2026-10": 2685000,
+       "2026-11": 2685000
       },
       "deal": {
        "2026-10": 2370000
@@ -390,22 +429,25 @@
       "name": "Ford Focus",
       "trim": "Titanium Stil Sedan 1.5L EcoBlue 115 PS",
       "list": {
-       "2026-10": 2720500
+       "2026-10": 2720500,
+       "2026-11": 2720500
       },
       "deal": {},
       "src": [
        "araclo (Ford)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-c-segmenti-sifir-arac-fiyatlari"
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-c-segmenti-sifir-arac-fiyatlari"
       ]
      },
      {
       "name": "Škoda Octavia",
       "trim": "Elite 1.5 TSI mHEV 150 PS DSG",
       "list": {
-       "2026-10": 2779900
+       "2026-10": 2779900,
+       "2026-11": 2780000
       },
       "deal": {
-       "2026-10": 2385500
+       "2026-10": 2385500,
+       "2026-11": 2385600
       },
       "src": [
        "Škoda",
@@ -416,10 +458,12 @@
       "name": "Toyota Corolla Hatchback",
       "trim": "1.8 Hybrid Flame e-CVT",
       "list": {
-       "2026-10": 2960000
+       "2026-10": 2960000,
+       "2026-11": 2960000
       },
       "deal": {
-       "2026-10": 2230000
+       "2026-10": 2230000,
+       "2026-11": 2320000
       },
       "src": [
        "Toyota",
@@ -438,7 +482,8 @@
       "trim": "evolution Eco-G 120 (LPG)",
       "list": {
        "2026-09": 1865000,
-       "2026-10": 1865000
+       "2026-10": 1865000,
+       "2026-11": 1865000
       },
       "deal": {},
       "src": [
@@ -451,7 +496,8 @@
       "trim": "V1 RWD Standart Menzil",
       "list": {
        "2026-09": 1909048,
-       "2026-10": 1909048
+       "2026-10": 1909048,
+       "2026-11": 1909048
       },
       "deal": {},
       "src": [
@@ -463,10 +509,12 @@
       "name": "Opel Mokka",
       "trim": "1.2 136 HP MT6 Edition",
       "list": {
-       "2026-10": 1990000
+       "2026-10": 1990000,
+       "2026-11": 1990000
       },
       "deal": {
-       "2026-10": 1572000
+       "2026-10": 1572000,
+       "2026-11": 1770000
       },
       "src": [
        "Opel",
@@ -475,26 +523,30 @@
      },
      {
       "name": "Ford Puma",
-      "trim": "ST-Line Black Edition (hibrit)",
+      "trim": "Titanium 1.0L EcoBoost 125 PS otomatik (hibrit)",
       "list": {
-       "2026-10": 1998700
+       "2026-10": 1998700,
+       "2026-11": 2171100
       },
       "deal": {},
       "src": [
        "araclo (Ford)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-b-segmenti-sifir-arac-fiyatlari"
-      ]
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-b-segmenti-sifir-arac-fiyatlari"
+      ],
+      "note": "Ekim'deki ST-Line Black Edition listeden çıktı"
      },
      {
       "name": "Kia Sportage",
       "trim": "1.6L 150 PS DCT Live",
       "list": {
        "2026-09": 2249000,
-       "2026-10": 2249000
+       "2026-10": 2249000,
+       "2026-11": 2249000
       },
       "deal": {
        "2026-09": 2149000,
-       "2026-10": 2099000
+       "2026-10": 2099000,
+       "2026-11": 2139000
       },
       "src": [
        "Kia",
@@ -502,23 +554,11 @@
       ]
      },
      {
-      "name": "Ford Kuga",
-      "trim": "Titanium 1.5L EcoBoost 186 PS",
-      "list": {
-       "2026-10": 2283200
-      },
-      "deal": {},
-      "src": [
-       "araclo (Ford)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-c-segmenti-sifir-arac-fiyatlari"
-      ],
-      "note": "2025 model yılı"
-     },
-     {
       "name": "Renault Captur",
       "trim": "Techno mild hybrid EDC 140 hp",
       "list": {
-       "2026-10": 2325000
+       "2026-10": 2325000,
+       "2026-11": 2325000
       },
       "deal": {},
       "src": [
@@ -530,7 +570,8 @@
       "name": "Peugeot 2008",
       "trim": "Allure 1.2 Hybrid 145 hp eDCS6",
       "list": {
-       "2026-10": 2353000
+       "2026-10": 2353000,
+       "2026-11": 2353000
       },
       "deal": {},
       "src": [
@@ -539,10 +580,27 @@
       ]
      },
      {
+      "name": "Renault Boreal",
+      "trim": "evolution TCe EDC 145 hp",
+      "list": {
+       "2026-10": 2379000,
+       "2026-11": 2379000
+      },
+      "deal": {
+       "2026-10": 2269000,
+       "2026-11": 2269000
+      },
+      "src": [
+       "Renault",
+       "https://best.renault.com.tr/fiyat-listesi/?kat=Binek"
+      ]
+     },
+     {
       "name": "Hyundai Kona",
       "trim": "1.6 T-GDI 180 PS DCT Prime",
       "list": {
-       "2026-10": 2366000
+       "2026-10": 2366000,
+       "2026-11": 2385000
       },
       "deal": {
        "2026-10": 2295000
@@ -553,24 +611,25 @@
       ]
      },
      {
-      "name": "Renault Boreal",
-      "trim": "evolution TCe EDC 145 hp",
+      "name": "Ford Kuga",
+      "trim": "Titanium 1.5L EcoBoost 186 PS",
       "list": {
-       "2026-10": 2379000
+       "2026-10": 2283200,
+       "2026-11": 2535600
       },
-      "deal": {
-       "2026-10": 2269000
-      },
+      "deal": {},
       "src": [
-       "Renault",
-       "https://best.renault.com.tr/fiyat-listesi/?kat=Binek"
-      ]
+       "araclo (Ford)",
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-c-segmenti-sifir-arac-fiyatlari"
+      ],
+      "note": "2025 model yılı"
      },
      {
       "name": "Hyundai Tucson",
       "trim": "1.6 T-GDI 180 PS 4x2 DCT Comfort",
       "list": {
-       "2026-10": 2599000
+       "2026-10": 2599000,
+       "2026-11": 2599000
       },
       "deal": {},
       "src": [
@@ -582,24 +641,28 @@
       "name": "MG ZS",
       "trim": "Hybrid+ Luxury",
       "list": {
-       "2026-10": 2685000
+       "2026-10": 2685000,
+       "2026-11": 2610000
       },
       "deal": {
-       "2026-10": 2349000
+       "2026-10": 2349000,
+       "2026-11": 2385000
       },
       "src": [
        "araclo (MG)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-b-segmenti-sifir-arac-fiyatlari"
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-b-segmenti-sifir-arac-fiyatlari"
       ]
      },
      {
       "name": "Nissan Qashqai",
       "trim": "1.3 DIG-T Mild Hybrid 158 PS Designpack",
       "list": {
-       "2026-10": 2855800
+       "2026-10": 2855800,
+       "2026-11": 2855800
       },
       "deal": {
-       "2026-10": 2269000
+       "2026-10": 2269000,
+       "2026-11": 2269000
       },
       "note": "Bu donanım Eylül listesinde yoktu",
       "src": [
@@ -611,10 +674,12 @@
       "name": "Toyota C-HR",
       "trim": "1.8 Hybrid Flame e-CVT",
       "list": {
-       "2026-10": 2859000
+       "2026-10": 2859000,
+       "2026-11": 2859000
       },
       "deal": {
-       "2026-10": 2400000
+       "2026-10": 2400000,
+       "2026-11": 2290000
       },
       "src": [
        "Toyota",
@@ -626,7 +691,8 @@
       "trim": "1.5 eTSI 150 PS DSG Impulse (2026)",
       "list": {
        "2026-09": 2860000,
-       "2026-10": 2860000
+       "2026-10": 2860000,
+       "2026-11": 2860100
       },
       "deal": {},
       "src": [
@@ -638,10 +704,12 @@
       "name": "Citroën C5 Aircross",
       "trim": "1.2 Hybrid 145 eDCS6 Plus",
       "list": {
-       "2026-10": 2865000
+       "2026-10": 2865000,
+       "2026-11": 2865000
       },
       "deal": {
-       "2026-10": 2399000
+       "2026-10": 2399000,
+       "2026-11": 2399000
       },
       "src": [
        "Citroën",
@@ -649,24 +717,11 @@
       ]
      },
      {
-      "name": "Toyota Yaris Cross",
-      "trim": "1.5 Hybrid Flame e-CVT",
-      "list": {
-       "2026-10": 2868000
-      },
-      "deal": {
-       "2026-10": 2388000
-      },
-      "src": [
-       "Toyota",
-       "https://turkiye.toyota.com.tr/middle/fiyat-listesi/"
-      ]
-     },
-     {
       "name": "Renault Austral",
       "trim": "techno mild hybrid 150 hp",
       "list": {
-       "2026-10": 2900000
+       "2026-10": 2900000,
+       "2026-11": 2900000
       },
       "deal": {},
       "src": [
@@ -678,7 +733,8 @@
       "name": "Volkswagen T-Roc",
       "trim": "1.5 eTSI 150 PS DSG Life",
       "list": {
-       "2026-10": 2916000
+       "2026-10": 2916000,
+       "2026-11": 2916100
       },
       "deal": {},
       "src": [
@@ -687,14 +743,32 @@
       ]
      },
      {
+      "name": "Toyota Yaris Cross",
+      "trim": "1.5 Hybrid Flame e-CVT",
+      "list": {
+       "2026-10": 2868000,
+       "2026-11": 2926000
+      },
+      "deal": {
+       "2026-10": 2388000,
+       "2026-11": 2545000
+      },
+      "src": [
+       "Toyota",
+       "https://turkiye.toyota.com.tr/middle/fiyat-listesi/"
+      ]
+     },
+     {
       "name": "Peugeot 3008",
       "trim": "Allure 1.2 Hybrid 145 hp eDCS6",
       "list": {
        "2026-09": 2967000,
-       "2026-10": 2967000
+       "2026-10": 2967000,
+       "2026-11": 2967000
       },
       "deal": {
-       "2026-10": 2755000
+       "2026-10": 2755000,
+       "2026-11": 2755000
       },
       "src": [
        "Peugeot",
@@ -705,10 +779,12 @@
       "name": "Toyota Corolla Cross",
       "trim": "1.8 Hybrid Flame e-CVT",
       "list": {
-       "2026-10": 3413000
+       "2026-10": 3413000,
+       "2026-11": 3413000
       },
       "deal": {
-       "2026-10": 2899000
+       "2026-10": 2899000,
+       "2026-11": 2899000
       },
       "src": [
        "Toyota",
@@ -719,7 +795,8 @@
       "name": "Volkswagen Tiguan",
       "trim": "Life 1.5 eTSI 150 PS DSG",
       "list": {
-       "2026-10": 3600000
+       "2026-10": 3600000,
+       "2026-11": 3600100
       },
       "deal": {},
       "src": [
@@ -738,23 +815,28 @@
       "name": "MG7",
       "trim": "Excellence 170 HP",
       "list": {
-       "2026-10": 3110000
+       "2026-10": 3110000,
+       "2026-11": 3110000
       },
       "deal": {
-       "2026-10": 2960000
+       "2026-10": 2960000,
+       "2026-11": 2910000
       },
       "src": [
        "araclo (MG)",
-       "https://www.araclo.com/sifir-arac-fiyatlari/ekim-2026-d-segmenti-sifir-arac-fiyatlari"
+       "https://www.araclo.com/sifir-arac-fiyatlari/kasim-2026-d-segmenti-sifir-arac-fiyatlari"
       ]
      },
      {
       "name": "Hyundai Ioniq 6",
       "trim": "125 kW Standart Menzil Advance (elektrikli)",
       "list": {
-       "2026-10": 3246000
+       "2026-10": 3246000,
+       "2026-11": 3246000
       },
-      "deal": {},
+      "deal": {
+       "2026-11": 3243000
+      },
       "src": [
        "Hyundai",
        "https://www.hyundai.com/tr/tr/satis/fiyat-listesi.html"
@@ -764,7 +846,8 @@
       "name": "Peugeot 5008",
       "trim": "Allure 1.2 Hybrid 145 hp eDCS6",
       "list": {
-       "2026-10": 3426000
+       "2026-10": 3426000,
+       "2026-11": 3426000
       },
       "deal": {},
       "src": [
@@ -776,7 +859,8 @@
       "name": "Volkswagen Tayron",
       "trim": "1.5 eTSI 150 PS DSG Life",
       "list": {
-       "2026-10": 3475150
+       "2026-10": 3475150,
+       "2026-11": 3475250
       },
       "deal": {},
       "src": [
@@ -790,7 +874,8 @@
       "trim": "Premium 1.5 TSI mHEV 150 PS DSG",
       "list": {
        "2026-09": 3774900,
-       "2026-10": 3774900
+       "2026-10": 3774900,
+       "2026-11": 3775000
       },
       "deal": {},
       "src": [
@@ -802,7 +887,8 @@
       "name": "Kia EV6",
       "trim": "125 kW Elegance (elektrikli)",
       "list": {
-       "2026-10": 3790000
+       "2026-10": 3790000,
+       "2026-11": 3790000
       },
       "deal": {},
       "src": [
@@ -815,7 +901,8 @@
       "trim": "1.5 eTSI 150 PS DSG Impression",
       "list": {
        "2026-09": 4010000,
-       "2026-10": 4010000
+       "2026-10": 4010000,
+       "2026-11": 4010100
       },
       "deal": {},
       "src": [
@@ -827,7 +914,8 @@
       "name": "Škoda Kodiaq",
       "trim": "Premium 1.5 TSI mHEV 150 PS DSG",
       "list": {
-       "2026-10": 4049900
+       "2026-10": 4049900,
+       "2026-11": 4050000
       },
       "deal": {},
       "src": [
@@ -839,7 +927,8 @@
       "name": "Renault Rafale",
       "trim": "esprit alpine E-Tech full hybrid 200 hp",
       "list": {
-       "2026-10": 4050000
+       "2026-10": 4050000,
+       "2026-11": 4050000
       },
       "deal": {},
       "src": [
@@ -851,10 +940,12 @@
       "name": "Nissan X-Trail",
       "trim": "1.5 VC-T Mild Hybrid 163 PS Platinum",
       "list": {
-       "2026-10": 5098300
+       "2026-10": 5098300,
+       "2026-11": 5098300
       },
       "deal": {
-       "2026-10": 4350000
+       "2026-10": 4350000,
+       "2026-11": 4350000
       },
       "src": [
        "Nissan",
